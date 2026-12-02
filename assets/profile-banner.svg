@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<title id="title">Mohamed Badawi — Vizioni AI Studio</title><desc id="desc">Creative technology, AI automation and project management.</desc>
+<rect width="1200" height="320" rx="18" fill="#121E3E"/>
+<path d="M0 1H1200" stroke="#D9B577" stroke-width="3"/>
+<g fill="none" stroke="#D9B577" opacity=".23">
+<circle cx="1040" cy="160" r="112"/><circle cx="1040" cy="160" r="83"/><circle cx="1040" cy="160" r="54"/>
+<path d="M900 160h280M1040 20v280"/>
+</g>
+<g stroke="#1EDDEB" stroke-width="2" fill="none" opacity=".75"><path d="M954 103l86 57 86-57M954 217l86-57 86 57"/><circle cx="1040" cy="160" r="9" fill="#1EDDEB"/><circle cx="954" cy="103" r="5"/><circle cx="1126" cy="217" r="5"/></g>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="64" y="62" font-size="17" letter-spacing="5" fill="#D9B577" font-weight="bold">VIZIONI AI STUDIO</text>
+<text x="60" y="142" font-size="58" font-weight="bold" fill="#F8F3EE">Mohamed Badawi</text>
+<text x="64" y="187" font-size="24" fill="#F8F3EE">AI automation · Creative technology · PMP®</text>
+<path d="M64 215H174" stroke="#1EDDEB" stroke-width="3"/>
+<text x="64" y="257" font-size="19" fill="#D9B577" letter-spacing="1">From creative ideas to engineered workflows.</text>
+</g></svg>
